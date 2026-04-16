@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+@font-face {
+  font-family:'TT Lakes-Bold';
+  src: url('TTLakes-Bold.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family:'TT Lakes-Thin';
+  src: url('TTLakes-ExtraLight.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family:'TT Lakes-Medium';
+  src: url('TTLakes-Medium.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.top-img{
+    padding-top: 18px;
+    width: 320px;
+    padding-left: 24px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+.search-b{
+    margin: 0 17px 0 0;
+}
+
+.group-b{
+    margin-right: 80px;
+}
+
+.left-side{
+    width: 320px;
+    position: fixed;
+    box-shadow: grey 1px 0 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.half-circle{
+    background-color:#41F6D7;
+    border-radius: 0px 100px 100px 0;
+    width: 4px;
+    height: 32px;
+}
+
+.title{
+    display: flex;
+    gap: 24px;
+    margin-top: 50px;
+    align-items:center ;
+}
+.title_text{
+    font-family: "TT Lakes-Medium";
+    color: #7E7E82;
+    font-size: 16px
+
+}
+
+.list_disription{
+    display:flex ;
+    gap: 35px;
+    flex-direction: column;
+}
+
+.disc{
+    font-family: "TT Lakes-Medium";
+    color: black;
+    font-size: 16px;
+    margin-top: 32px;
+    margin-left: 24px;
+}
+
+footer{
+    margin-top: auto;
+    padding-left: 24px;
+    padding-bottom: 32px;
+}
+
+.mail{
+    font-family: "TT Lakes-Medium";
+    font-weight: 500;
+    margin-bottom: 12px;
+    margin-top: 10px;
+}
+.number{
+    font-family: "TT Lakes-Bold";
+    font-weight: 700;
+}
+
+.lang{
+    margin-top: 40px;
+    font-family: "TT Lakes-Medium";
+}
+.lang-choose_button:checked + label{
+    color: #7E7E82;
+}
